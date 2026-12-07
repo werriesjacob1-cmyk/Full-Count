@@ -1,161 +1,17 @@
 {
-  "generated_at": "2026-11-30T22:08:10.154660Z",
+  "generated_at": "2026-12-07T22:38:11.224594Z",
   "window": {
-    "start": "2026-10-24",
-    "end": "2026-11-28"
+    "start": "2026-10-31",
+    "end": "2026-12-05"
   },
   "method": "platt",
   "test_frac": 0.3,
-  "n_rows_total": 740,
-  "n_train": 518,
-  "n_heldout": 222,
+  "n_rows_total": 0,
+  "n_train": 0,
+  "n_heldout": 0,
   "min_fit_rows": 200,
   "min_heldout_rows": 150,
   "min_brier_improvement": 0.0015,
-  "decisions": [
-    {
-      "prop_type": "doubles",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "hard_hit_105",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "hits",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "hits_runs_rbis",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "home_run",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "nrfi_combined",
-      "n_train": 3,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 3 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "pitcher_outs",
-      "n_train": 6,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 6 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "rbis",
-      "n_train": 53,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 53 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "runs",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "singles",
-      "n_train": 54,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 54 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "strikeouts",
-      "n_train": 6,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 6 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "total_bases",
-      "n_train": 36,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 36 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    },
-    {
-      "prop_type": "triples",
-      "n_train": 36,
-      "n_heldout": null,
-      "action": "skip",
-      "reason": "only 36 train rows (need >= 200)",
-      "brier_improvement": null,
-      "log_loss_improvement": null,
-      "candidate_brier_after": null,
-      "existing_brier_after": null
-    }
-  ],
+  "decisions": [],
   "promoted": []
 }
